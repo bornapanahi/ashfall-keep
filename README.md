@@ -4,7 +4,7 @@ A dark medieval 2D platformer about a lone knight climbing through a ruined, ash
 
 **Play it in your browser:** https://bornapanahi.github.io/ashfall-keep/
 
-Version 1.56.1, alpha. No install needed. You can also download `index.html` and double-click it to play offline. Your progress saves in your browser.
+Version 1.56.4, beta. No install needed. You can also download `index.html` and double-click it to play offline. Your progress saves in your browser.
 
 ![Ashfall Keep title screen](screenshots/title-screen.png)
 
@@ -21,7 +21,7 @@ Version 1.56.1, alpha. No install needed. You can also download `index.html` and
 | Dash | Left Shift or K | RB or RT / R1 or R2 | D |
 | Ember bolt | Right click or E | B / Circle | E |
 | Mend (heal) | Hold F or R | Hold LT / L2 | Hold R |
-| Switch weapon | Q, number keys 1-7, or mouse wheel | Next: Y / Triangle. Previous: LB / L1 | Q |
+| Switch weapon | Next: Tab. Previous: Q. Number keys 1-8 pick one, or use the mouse wheel | Next: Y / Triangle. Previous: LB / L1 | Q |
 | Ember Shrine | W at a lit lantern | Up at a lit lantern | Up at a lit lantern |
 | Pause | Esc or P | Menu / Options | Pause button |
 | Mute | M | | |
