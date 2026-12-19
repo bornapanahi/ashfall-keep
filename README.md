@@ -4,7 +4,7 @@ A dark medieval 2D platformer about a lone knight climbing through a ruined, ash
 
 **Play it in your browser:** https://bornapanahi.github.io/ashfall-keep/
 
-Version 1.56.4, beta. No install needed. You can also download `index.html` and double-click it to play offline. Your progress saves in your browser.
+Version 1.57.0, beta. No install needed. You can also download `index.html` and double-click it to play offline. Your progress saves in your browser.
 
 ![Ashfall Keep title screen](screenshots/title-screen.png)
 
