@@ -21,3 +21,5 @@ CC-BY licences require crediting the artist, which the in-game Credits screen do
 ## Art
 
 The castle skyline background layer behind the levels was generated with SpriteCook (AI image tool) and placed in the game by Borna Panahi. A realistic title picture made with Google Gemini is saved in `art/` but is not currently used. If you publish the game on a store, check its AI-content disclosure rules and mention this there.
+
+© 2026 Borna Panahi, Studio Panahi. All rights reserved. This covers the game code and original art only. The OpenGameArt music keeps its own licenses, listed above.

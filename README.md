@@ -59,3 +59,5 @@ Beating a mini boss for the first time gives you its Sigil, a lasting power, plu
 **Created and programmed by Borna Panahi.** A Studio Panahi game.
 
 Music from OpenGameArt by Alexandr Zhelanov, Hitctrl, bosslevelaudio and ProjectHelmet. Full music and art credits are in [CREDITS.md](CREDITS.md) and on the in-game Credits screen (press C on the title screen, or View / Share on a controller).
+
+© 2026 Borna Panahi, Studio Panahi. All rights reserved. This covers the game code and original art only. The OpenGameArt music keeps its own licenses, listed above.
